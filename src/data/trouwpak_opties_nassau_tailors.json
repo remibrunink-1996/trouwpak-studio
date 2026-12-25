@@ -1,0 +1,2692 @@
+{
+  "meta": {
+    "appName": "Trouwpak Studio — Villa Castelletto 2027",
+    "tailor": {
+      "name": "Nassau Tailors",
+      "location": "Nieuwe 's-Gravelandseweg 1-M, Het Spieghel, Bussum",
+      "website": "https://www.nassautailors.com/nl/made-to-measure/weddings",
+      "leadTimeOwnCollection": "3 tot 4 weken",
+      "leadTimeCutLength": "5 tot 6 weken",
+      "appointmentTarget": "13 februari 2027",
+      "millsItalian": [
+        "Loro Piana",
+        "Ermenegildo Zegna",
+        "Vitale Barberis Canonico",
+        "Carlo Barbera"
+      ],
+      "millsBritish": [
+        "Fox Brothers",
+        "Holland & Sherry",
+        "Harrisons of Edinburgh",
+        "Abraham Moon"
+      ]
+    },
+    "weddingContext": {
+      "civilDate": "11 juni 2027 (Gemeente Utrecht)",
+      "ceremonyDate": "17 juni 2027 (16-18 juni 2027)",
+      "venue": "Villa Castelletto, Sinalunga, Toscane (Italië)",
+      "expectedClimate": "Warm en zonnig (24°C - 30°C overdag, aangenaam zacht in de avond)",
+      "groomProfile": {
+        "hairStyle": "Compacte krulcoupe",
+        "sideburnsOptions": [
+          "Korte taper fade",
+          "Mid-ear klassiek",
+          "Recht hoog"
+        ],
+        "build": "Atletisch / sportief (brede schouders, smalle taille, stevige bovenbenen)",
+        "watch": "Tissot Le Locle Powermatic 80 (tweekleurig staal & goud)",
+        "initialVision": "Diep botanisch groen driedelig maatpak, ivoren stropdas, donkerbruine suède loafers"
+      }
+    }
+  },
+  "defaultSelections": {
+    "suit_pieces": "three_piece",
+    "construction": "full_canvas",
+    "fit": "tailored_athletic",
+    "fabric_color": "deep_botanical_green",
+    "fabric_material": "high_twist_wool",
+    "fabric_weight": "summer_mid_240_270",
+    "fabric_pattern": "solid_open_weave",
+    "fabric_mill_origin": "italian_mills",
+    "jacket_closure": "single_2btn",
+    "lapel_style": "peak_lapel",
+    "lapel_width": "classic_8_5cm",
+    "shoulder_style": "soft_spalla_camicia",
+    "jacket_pockets": "flap_pockets",
+    "breast_pocket": "barchetta",
+    "jacket_vents": "double_vent",
+    "jacket_lining_type": "half_lined",
+    "jacket_lining_color": "tonal_or_botanical",
+    "jacket_buttons": "dark_brown_horn",
+    "jacket_details": [
+      "functional_cuffs",
+      "amf_stitching",
+      "milanese_buttonhole",
+      "monogram_date"
+    ],
+    "waistcoat_style": "single_breasted_u_or_v",
+    "waistcoat_fabric": "matching_suit_fabric",
+    "waistcoat_lapels": "no_lapel",
+    "waistcoat_back": "breathable_lining",
+    "trouser_waistband": "side_adjusters",
+    "trouser_closure": "extended_waistband",
+    "trouser_rise": "high_rise",
+    "trouser_pleats": "single_pleat",
+    "trouser_cuff": "turn_up_4_5cm",
+    "trouser_break": "no_break",
+    "shirt_color": "ivory_offwhite",
+    "shirt_fabric": "fine_twill",
+    "shirt_collar": "semi_spread",
+    "shirt_cuffs": "single_barrel_watch_allowance",
+    "shirt_placket": "french_placket",
+    "neckwear_type": "necktie",
+    "neckwear_fabric": "grenadine_silk",
+    "neckwear_color": "ivory_champagne",
+    "pocket_square": "ivory_linen_presidential",
+    "shoe_model": "suede_penny_or_tassel_loafer",
+    "shoe_color": "dark_espresso_brown",
+    "socks_style": "no_show_or_over_calf",
+    "belt_choice": "no_belt_side_adjusters",
+    "watch_styling": "tissot_two_tone",
+    "sunglasses": "classic_tortoise",
+    "boutonniere_style": "tuscan_olive_white_bloom",
+    "boutonniere_attachment": "real_buttonhole_with_loop"
+  },
+  "categories": [
+    {
+      "id": "foundation",
+      "step": 1,
+      "title": "Basis & Constructie",
+      "subtitle": "De fundering van je maatpak bij Nassau Tailors",
+      "icon": "layers",
+      "decisions": [
+        {
+          "id": "suit_pieces",
+          "label": "2-delig of 3-delig pak?",
+          "whyItMatters": "Een gilet geeft je overdag een duidelijke bruidegom-status en zorgt ervoor dat je er 's avonds in Toscane nog steeds scherp en aangekleed uitziet zodra je colbert uitgaat.",
+          "nassauTailorsNote": "Bij Nassau Tailors start een 2-delig trouwpak vanaf €1.498 en een 3-delig trouwpak vanaf €1.848 (afhankelijk van de gekozen stof).",
+          "visualType": "silhouette_toggle",
+          "options": [
+            {
+              "id": "three_piece",
+              "name": "3-delig (Jasje + Gilet + Broek)",
+              "shortDesc": "De klassieke bruidegom-keuze; ook stijlvol zonder jasje.",
+              "pros": [
+                "Duidelijk onderscheid van gasten",
+                "Blijft gekleed tijdens diner en feest zonder jasje",
+                "Verbergt de broekband en overhemd-overgang"
+              ],
+              "cons": [
+                "Extra laag overdag (op te lossen met open stof en halve voering)",
+                "Iets hogere prijs (+€350 richtprijs)"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "hasWaistcoat": true
+              }
+            },
+            {
+              "id": "two_piece",
+              "name": "2-delig (Jasje + Broek)",
+              "shortDesc": "Luchtiger en moderner, direct draagbaar na de bruiloft.",
+              "pros": [
+                "Koeler bij 28°C+ in de zon",
+                "Makkelijker opnieuw te dragen voor zakelijke of feestelijke gelegenheden"
+              ],
+              "cons": [
+                "Minder formeel zodra het jasje uitgaat"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "hasWaistcoat": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "construction",
+          "label": "Binnenwerk & Constructie",
+          "whyItMatters": "Het binnenwerk (canvas) bepaalt hoe het jasje ademt, hoe soepel het over je borst valt en hoe lang het mooi blijft.",
+          "nassauTailorsNote": "Nassau Tailors biedt Unconstructed (vanaf €1.098/€1.398), Half Canvas, Full Canvas (vanaf €1.298/€1.648) en handgemaakte Made in Italy Full Canvas (vanaf €2.098).",
+          "visualType": "cutaway_diagram",
+          "options": [
+            {
+              "id": "full_canvas",
+              "name": "Full Canvas",
+              "shortDesc": "Doorlopend paardenhaar binnenwerk dat zich naar je lichaam vormt.",
+              "pros": [
+                "Ademt beter dan geplakte tussenlagen",
+                "Mooie 3D-rol op het revers",
+                "Vormt zich naar jouw postuur en blijft jarenlang mooi"
+              ],
+              "cons": [
+                "Iets zwaarder dan unconstructed",
+                "Hogere investering"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "drapeStyle": "structured_natural"
+              }
+            },
+            {
+              "id": "unconstructed",
+              "name": "Unconstructed (Soft Tailoring)",
+              "shortDesc": "Minimaal binnenwerk; draagt bijna zo licht als een vest.",
+              "pros": [
+                "Ultiem koel en licht in de Toscaanse zomer",
+                "Relaxte Italiaanse uitstraling"
+              ],
+              "cons": [
+                "Minder strakke borstlijn op formele trouwfoto's",
+                "Kreukt iets sneller rond het voorpand"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "drapeStyle": "relaxed"
+              }
+            },
+            {
+              "id": "half_canvas",
+              "name": "Half Canvas",
+              "shortDesc": "Canvas in borst en revers, lichter in het onderste deel.",
+              "pros": [
+                "Goede balans tussen structuur, ademend vermogen en prijs"
+              ],
+              "cons": [
+                "Iets minder soepele val onderaan dan full canvas"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "drapeStyle": "balanced"
+              }
+            },
+            {
+              "id": "made_in_italy",
+              "name": "Made in Italy (Full Canvas Handgemaakt)",
+              "shortDesc": "Topsegment van Nassau Tailors met extra handwerk.",
+              "pros": [
+                "Hoogste souplesse rond schouder en armsgat",
+                "Uitzonderlijke afwerking"
+              ],
+              "cons": [
+                "Vanaf €2.098",
+                "Circa 1 week langere levertijd"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "drapeStyle": "sartorial_italian"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fit",
+          "label": "Pasvorm & Silhouet",
+          "whyItMatters": "Bij een atletisch, gespierd postuur (6x/week trainen) voorkomt een op maat gesneden 'tailored' pasvorm dat het jasje trekt op de knoop of de broek spant op de bovenbenen.",
+          "nassauTailorsNote": "Nassau Tailors past het patroon specifiek aan op houding, schouderstand en bovenbenen (pasvormgarantie bij de pasafspraak).",
+          "visualType": "fit_comparison",
+          "options": [
+            {
+              "id": "tailored_athletic",
+              "name": "Tailored / Atletisch Maatwerk",
+              "shortDesc": "Ruimte op borst, schouders en bovenbenen; scherp getailleerd.",
+              "pros": [
+                "Accentueert V-vorm zonder te trekken",
+                "Comfortabel bij dansen (Quickstep/Jive!) en zitten",
+                "Tijdloos op foto's"
+              ],
+              "cons": [
+                "Vraagt nauwkeurig meten rond gewicht-doel (13 feb)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "fit": "tailored"
+              }
+            },
+            {
+              "id": "slim_fit",
+              "name": "Strak / Slim Fit",
+              "shortDesc": "Dicht op het lichaam met smalle pijpen.",
+              "pros": [
+                "Modern, scherp silhouet"
+              ],
+              "cons": [
+                "Minder luchtcirculatie bij warmte",
+                "Kan strak trekken bij bewegen of dansen"
+              ],
+              "tuscanyScore": 3,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "fit": "slim"
+              }
+            },
+            {
+              "id": "classic_italian",
+              "name": "Klassiek Italiaans (Iets ruimer)",
+              "shortDesc": "Vloeiende, elegante drape met iets vollere broekspijp.",
+              "pros": [
+                "Zeer luchtig in de zomer",
+                "Chique old-money uitstraling"
+              ],
+              "cons": [
+                "Kan minder scherp ogen als je gewend bent aan strakkere kleding"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "fit": "classic"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fabric",
+      "step": 2,
+      "title": "Stofkeuze, Weving & Kleur",
+      "subtitle": "Ademend in de Toscaanse zon én diep van kleur op foto's",
+      "icon": "palette",
+      "decisions": [
+        {
+          "id": "fabric_color",
+          "label": "Hoofdkleur van het pak",
+          "whyItMatters": "De kleur bepaalt de hele sfeer tussen de cipressen en zandkleurige muren van Villa Castelletto.",
+          "nassauTailorsNote": "Bekijk de stalen in Bussum altijd bij daglicht (bij het raam); diepgroen oogt binnen veel donkerder dan in Italiaans zonlicht.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "deep_botanical_green",
+              "name": "Diep Botanisch Groen (Forest Green)",
+              "shortDesc": "Rijk, chique donkergroen dat schittert in zonlicht.",
+              "hex": "#1F3B2C",
+              "accentHex": "#2C523D",
+              "pros": [
+                "Prachtig contrast met ivoren das en Toscaanse natuur",
+                "Onderscheidend zonder schreeuwerig te zijn",
+                "Combineert top met donkerbruin suède en tweekleurig horloge"
+              ],
+              "cons": [
+                "Let op dat het niet té donker (bijna zwart) oogt in de schaduw"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "suitColor": "#1F3B2C",
+                "suitShade": "#15291E"
+              }
+            },
+            {
+              "id": "olive_sage_green",
+              "name": "Olijf- / Saliegroen",
+              "shortDesc": "Lichter, zomers en mediterraans groen.",
+              "hex": "#4E634D",
+              "accentHex": "#627A61",
+              "pros": [
+                "Zeer zomers en licht",
+                "Neemt minder zonnewarmte op"
+              ],
+              "cons": [
+                "Iets minder formeel in de avond",
+                "Minder contrast met een lichte das"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "suitColor": "#4E634D",
+                "suitShade": "#3A4B39"
+              }
+            },
+            {
+              "id": "emerald_pine",
+              "name": "Smaragd / Dennengroen (Iets helderder)",
+              "shortDesc": "Duidelijk herkenbaar groen, ook binnen en op avondfoto's.",
+              "hex": "#214D3B",
+              "accentHex": "#2E6951",
+              "pros": [
+                "Blijft ook in schemerlicht onmiskenbaar groen"
+              ],
+              "cons": [
+                "Iets uitgesprokener dan diep botanisch groen"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "suitColor": "#214D3B",
+                "suitShade": "#17372A"
+              }
+            },
+            {
+              "id": "midnight_navy",
+              "name": "Klassiek Donkerblauw (Referentie)",
+              "shortDesc": "Tijdloze benchmark om in de preview mee te vergelijken.",
+              "hex": "#1B283C",
+              "accentHex": "#273954",
+              "pros": [
+                "Altijd veilig en zakelijk herbruikbaar"
+              ],
+              "cons": [
+                "Minder uniek dan diep botanisch groen"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "suitColor": "#1B283C",
+                "suitShade": "#111A28"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fabric_material",
+          "label": "Materiaal & Weving",
+          "whyItMatters": "In juni in Toscane wil je maximale luchtdoorlaatbaarheid zonder dat je pak er na de ceremonie volledig gekreukt uitziet.",
+          "nassauTailorsNote": "Vraag bij Nassau Tailors gericht naar 'High-Twist' / 'Tropical Wool' (bijv. VBC 4-Ply of Loro Piana Summertime / Zegna Traveller).",
+          "visualType": "texture_cards",
+          "options": [
+            {
+              "id": "high_twist_wool",
+              "name": "High-Twist / Tropical Wool (100% Wol)",
+              "shortDesc": "Open geweven zomerwol die ademt én kreukvrij blijft.",
+              "pros": [
+                "Laat wind door (open weving)",
+                "Veert kreukels direct terug (ook na autorit)",
+                "Strakke, chique matte uitstraling"
+              ],
+              "cons": [
+                "Iets drogere, stuggere touch dan zijdezachte Super 150's"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "fabricTexture": "matte_weave"
+              }
+            },
+            {
+              "id": "wool_silk_linen",
+              "name": "Wol / Zijde / Linnen Blend",
+              "shortDesc": "Italiaanse zomerklassieker met subtiele textuur en luxe glans.",
+              "pros": [
+                "Rijke visuele diepte in botanisch groen",
+                "Zeer luchtig",
+                "Kreukt veel minder dan 100% linnen"
+              ],
+              "cons": [
+                "Lichte 'slub'-textuur is iets informeler dan puur wol"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "fabricTexture": "slub_blend"
+              }
+            },
+            {
+              "id": "wool_mohair",
+              "name": "Wol / Mohair Blend",
+              "shortDesc": "Koel op de huid met verfijnde, feestelijke glans.",
+              "pros": [
+                "Voelt koel aan in de warmte",
+                "Vormvast en zeer geschikt voor een formele bruiloft"
+              ],
+              "cons": [
+                "Heeft een merkbare glans in fel zonlicht"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "fabricTexture": "subtle_sheen"
+              }
+            },
+            {
+              "id": "pure_linen",
+              "name": "100% Linnen",
+              "shortDesc": "Nonchalant en ultra-zomers.",
+              "pros": [
+                "Maximaal verkoelend"
+              ],
+              "cons": [
+                "Kreukt binnen 15 minuten sterk",
+                "Minder strak voor een driedelig pak"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 2,
+              "recommended": false,
+              "avatarPatch": {
+                "fabricTexture": "linen_crisp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fabric_weight",
+          "label": "Stofgewicht (GSM)",
+          "whyItMatters": "Té licht klinkt koel, maar hangt minder mooi en kreukt sneller. De 'sweet spot' voor open geweven zomerwol is 240–270 g/m².",
+          "nassauTailorsNote": "Let op: weving (open vs. dicht) bepaalt warmte méér dan puur gramgewicht.",
+          "visualType": "scale_selector",
+          "options": [
+            {
+              "id": "ultralight_210_235",
+              "name": "Ultralicht (210 – 235 g/m²)",
+              "shortDesc": "Vederlicht, puur voor hoogzomer.",
+              "pros": [
+                "Minimaal gewicht op het lichaam"
+              ],
+              "cons": [
+                "Broek valt minder zwaar/strak en kreukt sneller"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {}
+            },
+            {
+              "id": "summer_mid_240_270",
+              "name": "Zomer Sweet Spot (240 – 270 g/m²)",
+              "shortDesc": "Ideale balans tussen koelte, strakke drape en kreukherstel.",
+              "pros": [
+                "Uitstekende val van broek en jasje",
+                "In open weving heerlijk luchtig",
+                "Ook in het voor- en najaar nog te dragen"
+              ],
+              "cons": [
+                "Geen noemenswaardige nadelen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "all_season_280_300",
+              "name": "4-Seizoenen (280 – 300 g/m²)",
+              "shortDesc": "Volle, zeer strakke val voor het hele jaar.",
+              "pros": [
+                "Hoogste kreukbestendigheid"
+              ],
+              "cons": [
+                "Kan bij 28°C+ in combinatie met een gilet warm aanvoelen"
+              ],
+              "tuscanyScore": 2,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        },
+        {
+          "id": "fabric_pattern",
+          "label": "Dessin & Structuur",
+          "whyItMatters": "Een subtiele weefstructuur geeft diepte aan donkergroen zonder te botsen met de das, corsage of trouwfoto's.",
+          "nassauTailorsNote": "Effen stoffen met een lichte micro-textuur (hopsack of fijne visgraat) fotograferen rustiger dan drukke ruiten.",
+          "visualType": "pattern_cards",
+          "options": [
+            {
+              "id": "solid_open_weave",
+              "name": "Effen met fijne open structuur (Hopsack / Fresco)",
+              "shortDesc": "Tijdloos, levendig van dichtbij, rustig op afstand.",
+              "pros": [
+                "Maximale elegantie",
+                "Makkelijk te combineren met grenadine das & pochet"
+              ],
+              "cons": [
+                "Minder uitgesproken patroon"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "pattern": "solid"
+              }
+            },
+            {
+              "id": "subtle_herringbone",
+              "name": "Subtiele Visgraat (Ton-sur-ton Herringbone)",
+              "shortDesc": "Klassieke verticale weving die subtiel licht vangt.",
+              "pros": [
+                "Verlengt het silhouet",
+                "Zeer luxe uitstraling van dichtbij"
+              ],
+              "cons": [
+                "Vraagt een rustige das zonder druk patroon"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "pattern": "herringbone"
+              }
+            },
+            {
+              "id": "windowpane_check",
+              "name": "Fijne Ruit (Windowpane / Prince of Wales)",
+              "shortDesc": "Karaktervol Brits/Italiaans statement.",
+              "pros": [
+                "Uniek en persoonlijk"
+              ],
+              "cons": [
+                "Minder tijdloos op foto's; kan druk ogen bij een 3-delig pak"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "pattern": "check"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fabric_mill_origin",
+          "label": "Weverij & Levertijd",
+          "whyItMatters": "Italiaanse weverijen blinken uit in soepele, lichte zomerstoffen; Britse weverijen in stevige, droge high-twist stoffen.",
+          "nassauTailorsNote": "Eigen collectie: 3–4 weken levertijd. Cut-length (los besteld bij Loro Piana, Zegna, VBC, Holland & Sherry, etc.): 5–6 weken. Bij bestellen op 13 feb ruim op tijd voor juni!",
+          "visualType": "info_cards",
+          "options": [
+            {
+              "id": "italian_mills",
+              "name": "Italiaanse Weverij (VBC, Loro Piana, Zegna, Carlo Barbera)",
+              "shortDesc": "Luxe drape, verfijnde kleuren en lichte zomerblends.",
+              "pros": [
+                "Prachtige botanische groentinten",
+                "Zachte, soepele val",
+                "Past perfect bij Toscane"
+              ],
+              "cons": [
+                "Loro Piana/Zegna vallen in de hogere prijsklasse"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "british_mills",
+              "name": "Britse Weverij (Holland & Sherry, Harrisons, Fox Brothers)",
+              "shortDesc": "Bekend om extreem kreukvrije, open 'Fresco' zomerwol.",
+              "pros": [
+                "Onverslaanbare vormvastheid in hitte",
+                "Zeer duurzaam"
+              ],
+              "cons": [
+                "Iets stevigere/drogere textuur op de huid"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jacket",
+      "step": 3,
+      "title": "Het Colbert (Jasje)",
+      "subtitle": "Revers, schouders, zakken, voering & maatwerkdetails",
+      "icon": "shirt",
+      "decisions": [
+        {
+          "id": "jacket_closure",
+          "label": "Sluiting & Aantal Knopen",
+          "whyItMatters": "Bepaalt hoe open je jasje valt en hoeveel van je gilet en das zichtbaar blijft.",
+          "nassauTailorsNote": "Enkelrij 2-knoops of 3-roll-2 is het meest veelzijdig bij een 3-delig pak.",
+          "visualType": "jacket_front_svg",
+          "options": [
+            {
+              "id": "single_2btn",
+              "name": "Enkelrij — 2 Knopen",
+              "shortDesc": "De gouden standaard: slank, tijdloos en laat het gilet mooi zien.",
+              "pros": [
+                "Verlengt het bovenlichaam",
+                "Open te dragen bij warmte",
+                "Laat V-hals van het gilet perfect zien"
+              ],
+              "cons": [
+                "Onderste knoop altijd open laten"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "jacketClosure": "single_2btn"
+              }
+            },
+            {
+              "id": "single_3roll2",
+              "name": "Enkelrij — 3-Roll-2 (Italiaans)",
+              "shortDesc": "Drie knopen waarvan de bovenste zacht wegrolt in het revers.",
+              "pros": [
+                "Echt kenmerk van Italiaans maatwerk",
+                "Rijke rol in het revers"
+              ],
+              "cons": [
+                "Subtiel detail dat vooral kenners opvalt"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "jacketClosure": "single_3roll2"
+              }
+            },
+            {
+              "id": "single_1btn",
+              "name": "Enkelrij — 1 Knoop",
+              "shortDesc": "Strak, formeel en diepe V-uitsnijding.",
+              "pros": [
+                "Toont veel van het gilet en de das",
+                "Zeer feestelijk"
+              ],
+              "cons": [
+                "Minder geschikt om los als zakelijk jasje te dragen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "jacketClosure": "single_1btn"
+              }
+            },
+            {
+              "id": "double_breasted",
+              "name": "Double-Breasted (6x2)",
+              "shortDesc": "Krachtig, modieus en koninklijk silhouet.",
+              "pros": [
+                "Enorme uitstraling en brede schouderlijn"
+              ],
+              "cons": [
+                "Dubbele stoflaag over de buik (warmer in juni)",
+                "Wordt meestal dicht gedragen en minder vaak met gilet"
+              ],
+              "tuscanyScore": 2,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "jacketClosure": "double_breasted"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lapel_style",
+          "label": "Type Revers (Lapels)",
+          "whyItMatters": "De vorm van het revers stuurt de blik naar je gezicht en schouders en bepaalt hoe 'bruiloft-waardig' het pak oogt.",
+          "nassauTailorsNote": "Nassau Tailors maakt zowel klassieke als brede notch en peak revers, standaard met handgemaakt knoopsgat.",
+          "visualType": "lapel_diagram",
+          "options": [
+            {
+              "id": "peak_lapel",
+              "name": "Peak Lapel (Puntrevers)",
+              "shortDesc": "Omhoog wijzende punten: feestelijk, scherp en echt 'bruidegom'.",
+              "pros": [
+                "Accentueert schouders en taille",
+                "Zorgt direct voor trouwpak-allure in plaats van kantoorpak"
+              ],
+              "cons": [
+                "Iets formeler bij later hergebruik"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "lapelStyle": "peak"
+              }
+            },
+            {
+              "id": "notch_lapel",
+              "name": "Notch Lapel (Standaard inkeping)",
+              "shortDesc": "Tijdloos, rustig en na de bruiloft moeiteloos opnieuw te dragen.",
+              "pros": [
+                "Meest veelzijdig",
+                "Rustige lijnen bij een 3-delig pak"
+              ],
+              "cons": [
+                "Iets minder uitgesproken feestelijk dan een puntrevers"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "lapelStyle": "notch"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lapel_width",
+          "label": "Breedte van het Revers",
+          "whyItMatters": "Moet in verhouding zijn met je schouderbreedte én de breedte van je stropdas (ca. 8–8,5 cm).",
+          "nassauTailorsNote": "Kies bij een sportieve borst/schouder liever niet te smal (7 cm oogt snel gedateerd).",
+          "visualType": "width_slider",
+          "options": [
+            {
+              "id": "classic_8_5cm",
+              "name": "Klassiek / Gebalanceerd (8 – 8,5 cm)",
+              "shortDesc": "Tijdloze verhouding die over 20 jaar op trouwfoto's nog klopt.",
+              "pros": [
+                "Past perfect bij een 8 cm stropdas",
+                "Gebalanceerd bij atletische schouders"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "lapelWidth": "classic"
+              }
+            },
+            {
+              "id": "wide_9_5cm",
+              "name": "Italiaans Breed (9 – 9,5 cm)",
+              "shortDesc": "Krachtig, klassiek Italiaans statement (vooral bij Peak Lapel).",
+              "pros": [
+                "Zeer sartoriaal en mannelijk"
+              ],
+              "cons": [
+                "Vraagt een iets bredere das (8,5–9 cm)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "lapelWidth": "wide"
+              }
+            },
+            {
+              "id": "slim_7cm",
+              "name": "Smal (7 cm)",
+              "shortDesc": "Minimalistisch en slank.",
+              "pros": [
+                "Modern bij zeer smal postuur"
+              ],
+              "cons": [
+                "Kan uit verhouding ogen bij brede schouders"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "lapelWidth": "slim"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shoulder_style",
+          "label": "Schouderconstructie",
+          "whyItMatters": "Als je al natuurlijke schouderbreedte hebt door krachttraining, heb je geen dikke vulling nodig — een zachte schouder oogt juist veel eleganter.",
+          "nassauTailorsNote": "Vraag naar de zachte Italiaanse schouder of minimale vulling voor comfort tijdens het omhelzen en dansen.",
+          "visualType": "shoulder_diagram",
+          "options": [
+            {
+              "id": "soft_spalla_camicia",
+              "name": "Zachte Italiaanse Schouder (Spalla Camicia / Natural)",
+              "shortDesc": "Nauwelijks vulling; volgt je eigen atletische schouderlijn.",
+              "pros": [
+                "Ultiem draagcomfort en bewegingsvrijheid",
+                "Licht en ademend",
+                "Authentieke Italiaanse look"
+              ],
+              "cons": [
+                "Minder 'militair' strak dan Brits"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": true,
+              "avatarPatch": {
+                "shoulder": "soft"
+              }
+            },
+            {
+              "id": "lightly_padded",
+              "name": "Licht Gevuld (Modern Classic)",
+              "shortDesc": "Subtiele, strakke schouderlijn met een dunne vulling.",
+              "pros": [
+                "Zeer scherp op formele foto's",
+                "Corrigeert eventueel licht schouderverschil"
+              ],
+              "cons": [
+                "Iets warmer dan volledig ongevoerd"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "shoulder": "structured"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jacket_pockets",
+          "label": "Zakken op het Colbert",
+          "whyItMatters": "Klepzakken zijn veelzijdig (je kunt de klep ook naar binnen vouwen voor een strakke paspel-look!), paspelzakken zijn het formeelst.",
+          "nassauTailorsNote": "Klepzakken bieden dus eigenlijk twee looks in één.",
+          "visualType": "pocket_diagram",
+          "options": [
+            {
+              "id": "flap_pockets",
+              "name": "Rechte Klepzakken (Flap Pockets)",
+              "shortDesc": "Klassiek en veelzijdig; klep kan naar binnen worden gevouwen.",
+              "pros": [
+                "Tijdloos en in balans",
+                "2-in-1: met klep buiten of ingetrokken als paspel"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "pockets": "flap"
+              }
+            },
+            {
+              "id": "jetted_pockets",
+              "name": "Paspelzakken (Jetted / Besom)",
+              "shortDesc": "Geen klep, alleen een strakke lijn — super formeel.",
+              "pros": [
+                "Strakste en meest minimalistische lijn"
+              ],
+              "cons": [
+                "Minder casual na te dragen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "pockets": "jetted"
+              }
+            },
+            {
+              "id": "patch_pockets",
+              "name": "Opgestikte Zakken (Patch Pockets)",
+              "shortDesc": "Nonchalant Italiaans zomerjasje.",
+              "pros": [
+                "Heel makkelijk los te dragen op een chino na de bruiloft"
+              ],
+              "cons": [
+                "Eigenlijk te casual voor een formeel 3-delig trouwpak"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 2,
+              "recommended": false,
+              "avatarPatch": {
+                "pockets": "patch"
+              }
+            }
+          ]
+        },
+        {
+          "id": "breast_pocket",
+          "label": "Borstzak (Voor het Pochet)",
+          "whyItMatters": "De Italiaanse 'Barchetta'-borstzak heeft een lichte, elegante ronding zoals een klein bootje.",
+          "nassauTailorsNote": "Een geliefd maatwerkdetail dat het Italiaanse karakter versterkt.",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "barchetta",
+              "name": "Barchetta (Licht gebogen Italiaans)",
+              "shortDesc": "Subtiele kromming die de vorm van de borst volgt.",
+              "pros": [
+                "Echt kenmerk van Italiaans maatwerk",
+                "Houdt een pochet mooi op zijn plek"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "breastPocket": "barchetta"
+              }
+            },
+            {
+              "id": "welt_straight",
+              "name": "Klassiek Recht (Welt)",
+              "shortDesc": "Strakke rechte lijn.",
+              "pros": [
+                "Formeel en ingetogen"
+              ],
+              "cons": [
+                "Minder uitgesproken maatwerkdetail"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "breastPocket": "straight"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jacket_vents",
+          "label": "Splitten Achterzijde",
+          "whyItMatters": "Dubbele splitten zorgen dat het jasje niet openklapt als je je handen in je zakken doet of gaat zitten.",
+          "nassauTailorsNote": "Standaard aanrader bij maatpakken.",
+          "visualType": "vent_diagram",
+          "options": [
+            {
+              "id": "double_vent",
+              "name": "Dubbele Split (Zijkanten)",
+              "shortDesc": "Beste bewegingsvrijheid en mooiste pasvorm rond de heupen.",
+              "pros": [
+                "Valt strak bij zitten en lopen",
+                "Geen gapende achterkant bij handen in zakken"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "vents": "double"
+              }
+            },
+            {
+              "id": "single_vent",
+              "name": "Enkele Split (Midden)",
+              "shortDesc": "Traditioneel Amerikaans/Brits.",
+              "pros": [
+                "Eenvoudig"
+              ],
+              "cons": [
+                "Klapt sneller open bij zitten"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "vents": "single"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jacket_lining_type",
+          "label": "Voeringconstructie (Warmtebeheer!)",
+          "whyItMatters": "Een van de allerbelangrijkste keuzes voor 17 juni in Toscane: een halve voering (buggy lining) laat je rug ademen zonder dat het jasje zijn vorm verliest.",
+          "nassauTailorsNote": "Kies altijd ademende Bemberg/Cupro voering in plaats van polyester.",
+          "visualType": "lining_diagram",
+          "options": [
+            {
+              "id": "half_lined",
+              "name": "Half Gevoerd (Buggy-lined in Cupro/Bemberg)",
+              "shortDesc": "Voering alleen in mouwen en bovenrug; onderrug blijft open en luchtig.",
+              "pros": [
+                "Enorme verkoeling op de rug",
+                "Glijdt toch soepel over je overhemd en gilet",
+                "Prachtige zichtbare maatwerk-afwerking aan de binnenkant"
+              ],
+              "cons": [
+                "Binnenzakken minder vol stoppen (telefoon beter elders)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "full_lined",
+              "name": "Volledig Gevoerd (Cupro/Bemberg)",
+              "shortDesc": "Klassieke volledige binnenvoering.",
+              "pros": [
+                "Maximaal ruimte voor kleurrijke/bedrukte voering",
+                "Iets steviger gevoel"
+              ],
+              "cons": [
+                "Merkbaar warmer in juni"
+              ],
+              "tuscanyScore": 2,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            },
+            {
+              "id": "unlined",
+              "name": "Ongevoerd (Alleen mouwvoering)",
+              "shortDesc": "Maximaal luchtig.",
+              "pros": [
+                "Allerkoelst"
+              ],
+              "cons": [
+                "Kan iets meer trekken over een gilet"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        },
+        {
+          "id": "jacket_lining_color",
+          "label": "Kleur & Dessin Voering",
+          "whyItMatters": "De verborgen signatuur van je trouwpak — zichtbaar bij het openwaaien van het jasje en op detailfoto's.",
+          "nassauTailorsNote": "Nassau Tailors heeft ruime keuze in effen en botanische/jacquard voeringen én persoonlijk borduursel.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "tonal_or_botanical",
+              "name": "Botanisch / Ton-sur-ton Groen Jacquard",
+              "shortDesc": "Verfijnd donkergroen met subtiel ingeweven blad- of paisley-patroon.",
+              "hex": "#2A543E",
+              "pros": [
+                "Smaakvol en ingetogen",
+                "Past bij het Toscaanse thema"
+              ],
+              "cons": [
+                "Minder opvallend contrast"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "liningColor": "#2A543E"
+              }
+            },
+            {
+              "id": "champagne_ivory",
+              "name": "Champagne / Warm Ivoor",
+              "shortDesc": "Luxe contrast dat matcht met stropdas en overhemd.",
+              "hex": "#E8DFC8",
+              "pros": [
+                "Zeer feestelijk contrast bij groen"
+              ],
+              "cons": [
+                "Sneller gevoelig voor vlekjes aan de binnenzijde"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "liningColor": "#E8DFC8"
+              }
+            },
+            {
+              "id": "terracotta_bronze",
+              "name": "Warm Brons / Terracotta",
+              "shortDesc": "Knipoog naar de Toscaanse heuvels en zonsondergang.",
+              "hex": "#9E5A3C",
+              "pros": [
+                "Warme, unieke verrassing"
+              ],
+              "cons": [
+                "Iets uitgesprokener"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "liningColor": "#9E5A3C"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jacket_buttons",
+          "label": "Knopen",
+          "whyItMatters": "Donkerbruine hoornen knopen slaan de perfecte visuele brug tussen een diepgroen pak en donkerbruine suède loafers.",
+          "nassauTailorsNote": "Kies altijd echte natuurmaterialen (hoorn of corozo), nooit glimmend plastic.",
+          "visualType": "button_swatches",
+          "options": [
+            {
+              "id": "dark_brown_horn",
+              "name": "Donkerbruin Gevlamd Hoorn",
+              "shortDesc": "Natuurlijke tekening die harmonieert met bruine loafers en groen.",
+              "hex": "#4A3222",
+              "pros": [
+                "Verbindt het groene pak met de donkerbruine schoenen",
+                "Elk knoopje is uniek"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "buttonColor": "#4A3222"
+              }
+            },
+            {
+              "id": "matte_dark_green_corozo",
+              "name": "Mat Donkergroen Corozo (Ton-sur-ton)",
+              "shortDesc": "Plantaardig ivoor in dezelfde tint als het pak.",
+              "hex": "#1B3025",
+              "pros": [
+                "Ultra-rustig en modern minimalistisch"
+              ],
+              "cons": [
+                "Minder warm contrast met schoenen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "buttonColor": "#1B3025"
+              }
+            },
+            {
+              "id": "light_amber_horn",
+              "name": "Licht Cognac / Amber Hoorn",
+              "shortDesc": "Zomers, warm Italiaans contrast.",
+              "hex": "#8C5A32",
+              "pros": [
+                "Sterke Italiaanse zomer-vibe"
+              ],
+              "cons": [
+                "Iets minder formeel in de avond"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "buttonColor": "#8C5A32"
+              }
+            }
+          ]
+        },
+        {
+          "id": "jacket_details",
+          "label": "Sartoriale Afwerkingsdetails (Meerdere mogelijk)",
+          "whyItMatters": "Dit zijn de subtiele kenmerken waaraan je ziet dat een pak echt op maat is gemaakt.",
+          "nassauTailorsNote": "Vergeet niet het bloemenlusje achter het reversknoopsgat aan te vragen voor je corsage!",
+          "visualType": "multi_checkbox",
+          "multiSelect": true,
+          "options": [
+            {
+              "id": "functional_cuffs",
+              "name": "Werkende mouwknoopsgaten (Surgeon's Cuffs)",
+              "shortDesc": "4 licht overlappende ('kissing') knopen op de mouw die echt open kunnen.",
+              "pros": [
+                "Klassiek maatwerk-kenmerk"
+              ],
+              "cons": [
+                "Mouwlengte moet tijdens passen exact goed zijn"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "amf_stitching",
+              "name": "Handgestikte randen (AMF / Pick-stitching)",
+              "shortDesc": "Fijn ton-sur-ton stiksel langs revers en zakken.",
+              "pros": [
+                "Houdt de rand van het revers strak en plat",
+                "Subtiele luxe"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "milanese_buttonhole",
+              "name": "Handgemaakt reversknoopsgat + bloemenlusje",
+              "shortDesc": "Open reversknoopsgat met achterlusje om de corsagesteel vast te zetten.",
+              "pros": [
+                "Geen speldgaten in je kostbare stof",
+                "Corsage blijft kaarsrecht zitten"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "monogram_date",
+              "name": "Persoonlijk borduursel aan binnenzijde",
+              "shortDesc": "Bijv. 'R & F — 17.06.2027' of 'Villa Castelletto' bij de binnenzak.",
+              "pros": [
+                "Blijvende emotionele herinnering"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waistcoat",
+      "step": 4,
+      "title": "Het Gilet (Vest)",
+      "subtitle": "Voor het complete 3-delige plaatje — ook als het jasje uitgaat",
+      "icon": "vest",
+      "condition": {
+        "dependsOn": "suit_pieces",
+        "equals": "three_piece"
+      },
+      "decisions": [
+        {
+          "id": "waistcoat_style",
+          "label": "Model & Snit van het Gilet",
+          "whyItMatters": "Een double-breasted gilet of lage U-uitsnijding oogt uitzonderlijk chique tijdens het diner en feest in Toscane wanneer je jasje uit is.",
+          "nassauTailorsNote": "Zorg dat het gilet nét over de broekband heen valt (geen wit driehoekje overhemd zichtbaar!).",
+          "visualType": "waistcoat_svg",
+          "options": [
+            {
+              "id": "single_breasted_u_or_v",
+              "name": "Enkelrij (5 of 6 knopen, klassieke V- of U-lijn)",
+              "shortDesc": "Tijdloos, slank en rustig onder het colbert.",
+              "pros": [
+                "Minder warm (enkele stoflaag)",
+                "Onderste knoop altijd open voor soepele val"
+              ],
+              "cons": [
+                "Iets traditioneler dan double-breasted"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "waistcoatStyle": "single"
+              }
+            },
+            {
+              "id": "double_breasted_waistcoat",
+              "name": "Double-Breasted Gilet (6x3 / 8x4)",
+              "shortDesc": "Hoogste sartoriale klasse, fantastisch zonder jasje.",
+              "pros": [
+                "Enorme 'wow-factor' tijdens receptie en diner",
+                "Geeft borst extra definitie"
+              ],
+              "cons": [
+                "Dubbele laag stof op de buik (iets warmer)"
+              ],
+              "tuscanyScore": 3,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "waistcoatStyle": "double"
+              }
+            }
+          ]
+        },
+        {
+          "id": "waistcoat_fabric",
+          "label": "Stof & Kleur van het Gilet",
+          "whyItMatters": "Dezelfde stof als het pak oogt het meest verlengend en stijlvol; een contrasterend gilet is speelser.",
+          "nassauTailorsNote": "Bij diep botanisch groen werkt dezelfde stof vrijwel altijd het chiquest.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "matching_suit_fabric",
+              "name": "Zelfde stof & kleur als het pak",
+              "shortDesc": "Eén krachtig, harmonieus geheel.",
+              "hex": "#1F3B2C",
+              "pros": [
+                "Verlengt het lichaam optisch",
+                "Rustig en zeer stijlvol op foto's"
+              ],
+              "cons": [
+                "Minder contrast"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "waistcoatColor": "match_suit"
+              }
+            },
+            {
+              "id": "contrast_ivory_sand",
+              "name": "Contrasterend (Warm Zand / Ivoor linnen-wol)",
+              "shortDesc": "Klassieke Engelse/Italiaanse bruiloftslook met licht contrast.",
+              "hex": "#DDD3BE",
+              "pros": [
+                "Luchtige zomerse uitstraling",
+                "Licht reflecteert zon"
+              ],
+              "cons": [
+                "Breekt het silhouet in tweeën; pas op met combinatie ivoren das"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "waistcoatColor": "#DDD3BE"
+              }
+            }
+          ]
+        },
+        {
+          "id": "waistcoat_lapels",
+          "label": "Revers op het Gilet?",
+          "whyItMatters": "Kleine revers geven extra karakter zodra je jasje uitgaat, maar zonder revers oogt het onder een peak-lapel jasje rustiger.",
+          "nassauTailorsNote": "Bij een jasje met Peak Lapel adviseert een kleermaker vaak een gilet zónder revers (of een subtiele shawl).",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "no_lapel",
+              "name": "Zonder Revers (Clean)",
+              "shortDesc": "Laat het puntrevers van het jasje en de stropdas spreken.",
+              "pros": [
+                "Geen dubbele revers-lagen die botsen",
+                "Tijdloos en strak"
+              ],
+              "cons": [
+                "Iets eenvoudiger zonder jasje"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "waistcoatLapel": false
+              }
+            },
+            {
+              "id": "with_lapel",
+              "name": "Met subtiele Revers (Notch of Shawl)",
+              "shortDesc": "Extra aangekleed op de dansvloer zonder colbert.",
+              "pros": [
+                "Luxe detail zonder jasje"
+              ],
+              "cons": [
+                "Iets drukker als het jasje dicht zit"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "waistcoatLapel": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "waistcoat_back",
+          "label": "Achterpand van het Gilet",
+          "whyItMatters": "De achterkant bepaalt hoeveel warmte je kwijt kunt op je rug.",
+          "nassauTailorsNote": "Kies ademende voeringstof in een bijpassende kleur (niet te fel) voor het beste draagcomfort.",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "breathable_lining",
+              "name": "Ademende Cupro/Bemberg Voering + Verstelgesp",
+              "shortDesc": "Dun, glad (glijdt onder het jasje) en verstelbaar in de taille.",
+              "pros": [
+                "Veel koeler",
+                "Jasje blijft niet 'haken' op de rug",
+                "Strak af te stellen op de dag zelf"
+              ],
+              "cons": [
+                "Voering zichtbaar op de rug als jasje uit is (kies daarom een mooie ton-sur-ton voering!)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "full_suit_cloth_back",
+              "name": "Volledig in Pakstof",
+              "shortDesc": "Ziet er van achteren uit als een volledig kledingstuk zonder jasje.",
+              "pros": [
+                "Zeer verzorgd zonder colbert"
+              ],
+              "cons": [
+                "Merkbaar warmer en minder glad onder een half-gevoerd jasje"
+              ],
+              "tuscanyScore": 2,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trousers",
+      "step": 5,
+      "title": "De Pantalon (Broek)",
+      "subtitle": "Sluiting, taillehoogte, bandplooi, omslag & lengte",
+      "icon": "ruler",
+      "decisions": [
+        {
+          "id": "trouser_waistband",
+          "label": "Tailleband: Zijsluiting of Riemlussen?",
+          "whyItMatters": "Bij een 3-delig maatpak is een riem een stijl-no-go (de gesp drukt een bobbel onder het gilet). Side adjusters zijn strakker én stijlvoller.",
+          "nassauTailorsNote": "Nassau Tailors biedt side adjusters met messing/goudkleurige of zilverkleurige gespjes (tip: match met je tweekleurige horloge!).",
+          "visualType": "waistband_svg",
+          "options": [
+            {
+              "id": "side_adjusters",
+              "name": "Side Adjusters (Zijsluiting, géén riemlussen)",
+              "shortDesc": "Verstelbare gespjes op de heup — hét kenmerk van echt maatwerk.",
+              "pros": [
+                "Geen bobbel onder het gilet",
+                "Verlengt je benen optisch (geen horizontale riem-onderbreking)",
+                "Stel je na het diner makkelijk 1 cm losser"
+              ],
+              "cons": [
+                "Je kunt er geen riem in dragen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "hasBelt": false,
+                "sideAdjusters": true
+              }
+            },
+            {
+              "id": "belt_loops",
+              "name": "Klassieke Riemlussen",
+              "shortDesc": "Vertrouwd en bruikbaar met een suède riem.",
+              "pros": [
+                "Makkelijk casual te combineren na de bruiloft"
+              ],
+              "cons": [
+                "Riemgesp botst met de onderkant van het gilet"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "hasBelt": true,
+                "sideAdjusters": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "trouser_closure",
+          "label": "Bandsluiting Voorzijde",
+          "whyItMatters": "Een verlengde bandsluiting (extended waistband) geeft een super strakke, gladde lijn rond de buik.",
+          "nassauTailorsNote": "Prachtig in combinatie met side adjusters.",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "extended_waistband",
+              "name": "Verlengde Sluiting (Extended / Gurkha-inspired tab)",
+              "shortDesc": "Langere overslag met blinde haak of knoop — strak Italiaans.",
+              "pros": [
+                "Houdt de tailleband kaarsrecht",
+                "Ziet er geweldig uit zonder riem"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "standard_closure",
+              "name": "Standaard Knoopsluiting",
+              "shortDesc": "Klassieke rechte sluiting.",
+              "pros": [
+                "Eenvoudig en vertrouwd"
+              ],
+              "cons": [
+                "Minder kenmerkend maatwerk"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        },
+        {
+          "id": "trouser_rise",
+          "label": "Taillehoogte (Rise)",
+          "whyItMatters": "Een iets hogere taille (net onder de navel) voorkomt dat je overhemd onder het gilet uitpiept en laat je benen langer lijken.",
+          "nassauTailorsNote": "Zeker bij een 3-delig pak is mid-high tot high-rise essentieel.",
+          "visualType": "rise_diagram",
+          "options": [
+            {
+              "id": "high_rise",
+              "name": "Iets Hogere Taille (Mid-High / High Rise)",
+              "shortDesc": "Valt op de natuurlijke taille, sluit naadloos aan onder het gilet.",
+              "pros": [
+                "Nooit een wit randje overhemd zichtbaar",
+                "Klassieke Italiaanse proporties",
+                "Comfortabel bij zitten"
+              ],
+              "cons": [
+                "Even wennen als je normaal lage jeans draagt"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "trouserRise": "high"
+              }
+            },
+            {
+              "id": "mid_rise",
+              "name": "Standaard Mid-Rise",
+              "shortDesc": "Bekende hoogte iets boven het heupbeen.",
+              "pros": [
+                "Voelt direct vertrouwd aan"
+              ],
+              "cons": [
+                "Gilet moet iets langer gesneden worden om aan te sluiten"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "trouserRise": "mid"
+              }
+            }
+          ]
+        },
+        {
+          "id": "trouser_pleats",
+          "label": "Bandplooien (Pleats)",
+          "whyItMatters": "Door krachttraining, hardlopen en fietsen zijn bovenbenen vaak steviger. Eén enkele plooi geeft onzichtbare ruimte en valt als een streep naar beneden.",
+          "nassauTailorsNote": "Test bij Nassau Tailors zowel flat front als een enkele naar buiten vallende Italiaanse plooi (reverse single pleat).",
+          "visualType": "pleat_diagram",
+          "options": [
+            {
+              "id": "single_pleat",
+              "name": "Enkele Bandplooi (Single Pleat)",
+              "shortDesc": "Italiaanse elegantie + extra ruimte bij zitten, dansen en bovenbenen.",
+              "pros": [
+                "Voorkomt openstaande steekzakken bij gespierde bovenbenen",
+                "Luchtiger rond de dijen",
+                "Echt Italiaans maatwerk"
+              ],
+              "cons": [
+                "Moet goed op maat gesneden zijn zodat het niet 'bol' oogt"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "pleats": "single"
+              }
+            },
+            {
+              "id": "flat_front",
+              "name": "Geen Bandplooi (Flat Front)",
+              "shortDesc": "Strak, modern en minimalistisch.",
+              "pros": [
+                "Meest slanke en moderne vooraanzicht"
+              ],
+              "cons": [
+                "Iets minder bewegingsruimte bij het zitten en dansen"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "pleats": "flat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "trouser_cuff",
+          "label": "Omslag (Turn-up / Cuff)",
+          "whyItMatters": "Een omslag van 4–5 cm voegt onderaan gewicht toe aan een lichte zomerstof, waardoor de pijp kaarsrecht blijft hangen — én staat fantastisch boven suède loafers.",
+          "nassauTailorsNote": "Bij lichtere zomerwol is een 4,5 cm omslag technisch gezien een grote plus voor de valling.",
+          "visualType": "cuff_diagram",
+          "options": [
+            {
+              "id": "turn_up_4_5cm",
+              "name": "Met Omslag (4,5 cm Turn-up)",
+              "shortDesc": "Verzwaart de pijp en geeft een onmiskenbaar Italiaans accent boven loafers.",
+              "pros": [
+                "Broekspijp valt kaarsrecht en waait minder op",
+                "Super stijlvolle combinatie met suède loafers"
+              ],
+              "cons": [
+                "Iets minder strikt formeel dan zonder omslag"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": true,
+              "avatarPatch": {
+                "trouserCuff": true
+              }
+            },
+            {
+              "id": "plain_hem",
+              "name": "Zonder Omslag (Plain Hem)",
+              "shortDesc": "Strakke, schone afwerking — maximaal formeel.",
+              "pros": [
+                "Verlengt de benen maximaal",
+                "Hoogste formaliteit"
+              ],
+              "cons": [
+                "Lichte zomerstof kan iets sneller opkruipen bij de enkel"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "trouserCuff": false
+              }
+            }
+          ]
+        },
+        {
+          "id": "trouser_break",
+          "label": "Broeklengte (Break op de schoen)",
+          "whyItMatters": "Bepaalt hoeveel schoen (en enkel/sok) zichtbaar is wanneer je staat.",
+          "nassauTailorsNote": "Neem je definitieve trouwschoenen mee naar de pasafspraak zodat de lengte op de millimeter wordt afgespeld!",
+          "visualType": "break_diagram",
+          "options": [
+            {
+              "id": "no_break",
+              "name": "No Break (Net op de schoen, geen knik)",
+              "shortDesc": "Strakke verticale lijn tot de bovenrand van je loafers.",
+              "pros": [
+                "Laat de hele suède loafer zien",
+                "Oogt modern, licht en Italiaans"
+              ],
+              "cons": [
+                "Bij zitten komt een stukje kuit/sok in beeld (kies goede sokken!)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": true,
+              "avatarPatch": {
+                "trouserBreak": "none"
+              }
+            },
+            {
+              "id": "slight_break",
+              "name": "Slight / Half Break (Kleine knik)",
+              "shortDesc": "Klassieke lengte met één zachte vouw op de wreef.",
+              "pros": [
+                "Tijdloos en iets meer bedekking van de sok"
+              ],
+              "cons": [
+                "Iets minder scherp boven lage loafers"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "trouserBreak": "slight"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "step": 6,
+      "title": "Het Overhemd (Maatwerk)",
+      "subtitle": "Kleur afstemmen op de jurk, kraagvorm & ruimte voor het horloge",
+      "icon": "collar",
+      "decisions": [
+        {
+          "id": "shirt_color",
+          "label": "Kleur Overhemd (Check met de trouwjurk!)",
+          "whyItMatters": "Een spierwit overhemd kan een ivoren trouwjurk op foto's geel laten lijken. Off-white / zacht ivoor harmonieert bovendien warmer met diep botanisch groen.",
+          "nassauTailorsNote": "Vraag eventueel een klein stofstaaltje van de trouwjurk (via Finley of een vertrouwenspersoon) om de tint bij Nassau Tailors naast het overhemd te leggen.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "ivory_offwhite",
+              "name": "Warm Ivoor / Off-White",
+              "shortDesc": "Zacht, natuurlijk wit dat prachtig samengaat met groen en goud.",
+              "hex": "#FAF6EE",
+              "pros": [
+                "Zachter contrast met botanisch groen",
+                "Botst nooit met een ivoren bruidsjurk",
+                "Warm in Toscaans zonlicht"
+              ],
+              "cons": [
+                "Stem de ivoren das qua tint iets donkerder/rijker af (champagne/ecru) voor contrast"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "shirtColor": "#FAF6EE"
+              }
+            },
+            {
+              "id": "crisp_white",
+              "name": "Helder Wit",
+              "shortDesc": "Fris, klassiek en hoog contrast met een ivoren stropdas.",
+              "hex": "#FFFFFF",
+              "pros": [
+                "Laat een ivoren/champagne stropdas heel duidelijk uitkomen",
+                "Maximale frisheid"
+              ],
+              "cons": [
+                "Check of het niet te fel afsteekt tegen de kleur van de bruidsjurk"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "shirtColor": "#FFFFFF"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shirt_fabric",
+          "label": "Overhemdstof",
+          "whyItMatters": "Je wilt een stof die niet doorschijnt op foto's, prettig ademt en niet na een uur vol kreukels zit.",
+          "nassauTailorsNote": "Tip: overweeg 2 identieke overhemden te laten maken zodat je je voor het avondfeest kunt opfrissen!",
+          "visualType": "texture_cards",
+          "options": [
+            {
+              "id": "fine_twill",
+              "name": "Fijne Katoenen Twill (2-ply)",
+              "shortDesc": "Soepel, schijnt niet door en kreukt veel minder dan poplin.",
+              "pros": [
+                "Rijke, zijdezachte glans",
+                "Opaak (niet doorschijnend)",
+                "Blijft de hele dag kreukarm"
+              ],
+              "cons": [
+                "Fractie warmer dan ultradunne poplin"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "poplin",
+              "name": "Poplin (Glad & Licht)",
+              "shortDesc": "Luchtig, glad en formeel.",
+              "pros": [
+                "Zeer licht en koel in juni"
+              ],
+              "cons": [
+                "Kreukt sneller",
+                "Kan bij dunne weving iets doorschijnen (draag dan huidkleurig ondershirt)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            },
+            {
+              "id": "cotton_linen",
+              "name": "Katoen-Linnen Blend",
+              "shortDesc": "Extra ademend met lichte zomerstructuur.",
+              "pros": [
+                "Super koel"
+              ],
+              "cons": [
+                "Te casual in combinatie met formele zijden das"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        },
+        {
+          "id": "shirt_collar",
+          "label": "Kraagvorm",
+          "whyItMatters": "De kraagpunten moeten net onder het revers van je colbert verdwijnen, met precies genoeg ruimte voor je dasknoop.",
+          "nassauTailorsNote": "Kies een kraag met uitneembare baleinen (collar stays) voor kaarsrechte punten.",
+          "visualType": "collar_svg",
+          "options": [
+            {
+              "id": "semi_spread",
+              "name": "Semi-Spread (Medium Spread)",
+              "shortDesc": "De meest harmonieuze kraag: werkt met stropdas én mooi open in de avond.",
+              "pros": [
+                "Past bij zowel Four-in-Hand als Half Windsor",
+                "Valt ook zonder das 's avonds mooi open"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "collar": "semi_spread"
+              }
+            },
+            {
+              "id": "cutaway",
+              "name": "Cutaway / Extreme Spread",
+              "shortDesc": "Wijd uitlopende Italiaanse kraag.",
+              "pros": [
+                "Modieus Italiaans karakter"
+              ],
+              "cons": [
+                "Vraagt een vollere dasknoop",
+                "Oogt snel te wijd zonder das"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "collar": "cutaway"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shirt_cuffs",
+          "label": "Manchetten (Let op je Tissot horloge!)",
+          "whyItMatters": "Een maatwerkoverhemd kan aan je linkerpols 1 cm ruimer worden gemaakt zodat je Tissot Le Locle Powermatic 80 er moeiteloos onder glijdt.",
+          "nassauTailorsNote": "Draag je Tissot horloge tijdens het aanmeten bij Nassau Tailors!",
+          "visualType": "cuff_svg",
+          "options": [
+            {
+              "id": "single_barrel_watch_allowance",
+              "name": "Enkele Manchet (Afgeschuind/Afgerond) + Horlogeruimte",
+              "shortDesc": "Strak, praktisch, modern en comfortabel rond het horloge.",
+              "pros": [
+                "Geen manchetknopen die tegen je horloge tikken",
+                "Minder warm om de pols",
+                "Mooie 1 cm zichtbare rand onder het jasje"
+              ],
+              "cons": [
+                "Iets minder formeel dan dubbele manchet"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": true,
+              "avatarPatch": {
+                "cuffs": "single"
+              }
+            },
+            {
+              "id": "french_double_cuff",
+              "name": "Dubbele Manchet (French Cuff) met Manchetknopen",
+              "shortDesc": "Klassieke bruiloftsformaliteit met tweekleurige/gouden manchetknopen.",
+              "pros": [
+                "Zeer feestelijk",
+                "Extra persoonlijk accent via manchetknopen"
+              ],
+              "cons": [
+                "Dikkere laag om de pols",
+                "Minder makkelijk op te stropen tijdens het feest"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "cuffs": "double"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shirt_placket",
+          "label": "Knopenlijst & Borstzak",
+          "whyItMatters": "Een gladde voorkant zonder borstzak oogt direct strakker en formeler.",
+          "nassauTailorsNote": "Kies altijd géén borstzak op een trouwoverhemd; optioneel een subtiel ton-sur-ton monogram op de manchet.",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "french_placket",
+              "name": "Franse Sluiting (Glad, zichtbare parelmoer knopen)",
+              "shortDesc": "Strak en verfijnd zonder extra opgestikte bies.",
+              "pros": [
+                "Luxe parelmoer knopen zichtbaar als de das 's avonds afgaat",
+                "Schoon en tijdloos"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "concealed_placket",
+              "name": "Blinde Sluiting (Verborgen knopen)",
+              "shortDesc": "Ultra-minimalistisch en zeer formeel.",
+              "pros": [
+                "Volledig egale voorkant"
+              ],
+              "cons": [
+                "Oogt erg formeel/smoking-achtig als jasje en das uitgaan"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neckwear",
+      "step": 7,
+      "title": "Stropdas, Strik & Pochet",
+      "subtitle": "Textuur, contrast en de gouden pochet-regel",
+      "icon": "tie",
+      "decisions": [
+        {
+          "id": "neckwear_type",
+          "label": "Stropdas of Strik?",
+          "whyItMatters": "Een stropdas creëert een sterke verticale lijn die je langer doet lijken en past prachtig bij een Italiaans maatpak.",
+          "nassauTailorsNote": "Nassau Tailors heeft ook bijpassende zijden en linnen dassen en pochetten in de showroom.",
+          "visualType": "neckwear_svg",
+          "options": [
+            {
+              "id": "necktie",
+              "name": "Stropdas (8 – 8,5 cm breed)",
+              "shortDesc": "Tijdloos, stijlvol en de huidige voorkeur.",
+              "pros": [
+                "Verlengt het bovenlichaam",
+                "Klassiek Italiaans",
+                "Makkelijk 's avonds af te doen voor een losse feestlook"
+              ],
+              "cons": [
+                "Let op juiste lengte (punt raakt net de broekband)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "neckwearType": "tie"
+              }
+            },
+            {
+              "id": "bowtie",
+              "name": "Zelfstrik-Strik (Bow Tie)",
+              "shortDesc": "Feestelijk, speels en karaktervol.",
+              "pros": [
+                "Blijft uit de buurt van eten/wijn tijdens het diner"
+              ],
+              "cons": [
+                "Kan snel wat ouderwets of 'gala' ogen bij een groen zomerpak"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "neckwearType": "bowtie"
+              }
+            }
+          ]
+        },
+        {
+          "id": "neckwear_fabric",
+          "label": "Textuur van de Stropdas",
+          "whyItMatters": "Vermijd goedkoop ogende, spiegelgladde satijndassen — een geweven textuur zoals Grenadine of Shantung zijde vangt het Italiaanse zonlicht veel mooier.",
+          "nassauTailorsNote": "Grenadine zijde (geweven op historische Italiaanse weefgetouwen in Como!) is de ultieme kennerskeuze.",
+          "visualType": "texture_cards",
+          "options": [
+            {
+              "id": "grenadine_silk",
+              "name": "Grenadine Zijde (Garza Fina / Grossa)",
+              "shortDesc": "Luxe 3D-gaasweving uit Como — mat, rijk en extreem stijlvol.",
+              "pros": [
+                "Geen goedkope spiegelglans op foto's",
+                "Knoopt prachtig met een diepe 'dimple'",
+                "Italiaans erfgoed"
+              ],
+              "cons": [
+                "Gevoelig voor scherpe haakjes (pas op met corsagespeld!)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "tieTexture": "grenadine"
+              }
+            },
+            {
+              "id": "shantung_silk",
+              "name": "Shantung / Raw Silk",
+              "shortDesc": "Zomerse ruwe zijde met subtiele horizontale draadjes.",
+              "pros": [
+                "Ultieme Italiaanse zomertextuur",
+                "Prachtig bij open geweven wol"
+              ],
+              "cons": [
+                "Iets informeler dan grenadine"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "tieTexture": "shantung"
+              }
+            },
+            {
+              "id": "satin_jacquard",
+              "name": "Klassieke Zijde / Fijne Jacquard",
+              "shortDesc": "Gladder met een feestelijke glans.",
+              "pros": [
+                "Traditionele trouwlook"
+              ],
+              "cons": [
+                "Kan in felle zon wat te veel reflecteren"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "tieTexture": "satin"
+              }
+            }
+          ]
+        },
+        {
+          "id": "neckwear_color",
+          "label": "Kleur Stropdas",
+          "whyItMatters": "Zorg dat de das net genoeg contrast heeft met je overhemd (bijv. warm champagne/ivoor op off-white of helder wit).",
+          "nassauTailorsNote": "Vergelijk de das altijd direct over het gekozen overhemd én naast de groene pakstof.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "ivory_champagne",
+              "name": "Ivoor / Warm Champagne",
+              "shortDesc": "Chique, feestelijk en sluit aan bij de bruidsjurk en gouden horloge-accenten.",
+              "hex": "#EAE0C8",
+              "pros": [
+                "Tijdloze bruidegom-tint",
+                "Prachtig lichtpunt op het diepgroene pak"
+              ],
+              "cons": [
+                "Op een ivoren overhemd: kies een subtiel rijkere champagne-tint of grenadine textuur voor contrast"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "tieColor": "#EAE0C8"
+              }
+            },
+            {
+              "id": "sage_botanical_print",
+              "name": "Zacht Saliegroen / Botanisch Ton-sur-ton",
+              "shortDesc": "Rustige kleur-in-kleur harmonie.",
+              "hex": "#8FA38B",
+              "pros": [
+                "Zeer modern en rustig"
+              ],
+              "cons": [
+                "Minder klassiek 'bruidegom'-contrast dan ivoor/champagne"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "tieColor": "#8FA38B"
+              }
+            },
+            {
+              "id": "warm_terracotta_copper",
+              "name": "Warm Brons / Gedempt Terracotta",
+              "shortDesc": "Toscaans kleuraccent dat aansluit bij bruine loafers.",
+              "hex": "#A86443",
+              "pros": [
+                "Spreekt enorm in de Toscaanse omgeving"
+              ],
+              "cons": [
+                "Sterker kleuraccent — check harmonie met bloemen en jurk"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "tieColor": "#A86443"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pocket_square",
+          "label": "Pochet (Pocket Square)",
+          "whyItMatters": "Gouden regel: je pochet mag NOOIT uit exact dezelfde glanzende stof bestaan als je das. Hij moet aanvullen, niet kopiëren!",
+          "nassauTailorsNote": "Met een opvallende corsage aan de linkerkant houd je het pochet bij voorkeur rustig en strak gevouwen.",
+          "visualType": "pocket_square_svg",
+          "options": [
+            {
+              "id": "ivory_linen_presidential",
+              "name": "Ivoor/Wit Linnen — Strak gevouwen (Presidential / TV-fold)",
+              "shortDesc": "1 cm fris linnen randje boven de borstzak: onovertroffen chic.",
+              "hex": "#FAF6EE",
+              "pros": [
+                "Botst nooit met de corsage vlak erboven",
+                "Versterkt het frisse beeld van je overhemd"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "pocketSquare": "ivory_fold",
+                "pocketSquareColor": "#FAF6EE"
+              }
+            },
+            {
+              "id": "silk_botanical_puff",
+              "name": "Zijde met subtiel Groen/Ivoor dessin (Puff-fold)",
+              "shortDesc": "Speels Italiaans accent met zachte kleurenmix.",
+              "hex": "#DCE2D5",
+              "pros": [
+                "Verbindt groen pak en ivoren das visueel"
+              ],
+              "cons": [
+                "Kan druk worden als je óók een grote corsage draagt"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "pocketSquare": "silk_puff",
+                "pocketSquareColor": "#DCE2D5"
+              }
+            },
+            {
+              "id": "none_let_flower_shine",
+              "name": "Geen pochet (Alleen de corsage)",
+              "shortDesc": "Maximaal minimalistisch.",
+              "hex": "transparent",
+              "pros": [
+                "Alle aandacht naar de bloem"
+              ],
+              "cons": [
+                "Borstzak oogt wat leger zodra de corsage later op de avond afgaat"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "pocketSquare": "none"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwear",
+      "step": 8,
+      "title": "Schoenen, Sokken & Riem",
+      "subtitle": "Comfort voor een lange dag én Italiaanse flair",
+      "icon": "footprints",
+      "decisions": [
+        {
+          "id": "shoe_model",
+          "label": "Model Schoenen",
+          "whyItMatters": "Je staat, loopt (over Toscaans grind!) en danst de hele dag. Suède loafers passen geweldig bij een Italiaanse zomerbruiloft en lopen heerlijk snel in.",
+          "nassauTailorsNote": "Koop en loop je schoenen minimaal 6–8 weken van tevoren thuis in — en neem ze mee naar de pasafspraak!",
+          "visualType": "shoe_svg",
+          "options": [
+            {
+              "id": "suede_penny_or_tassel_loafer",
+              "name": "Suède Loafers (Penny of Tassel)",
+              "shortDesc": "De ultieme Italiaanse zomer-trouwschoen (huidige voorkeur!).",
+              "pros": [
+                "Soepel en direct comfortabel",
+                "Matte suède textuur staat waanzinnig bij botanisch groen",
+                "Authentieke Italiaanse stijl"
+              ],
+              "cons": [
+                "Inspuiten met goede suède-beschermer tegen grindstof en wijn!"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": true,
+              "avatarPatch": {
+                "shoeType": "loafer"
+              }
+            },
+            {
+              "id": "leather_oxford",
+              "name": "Gladleren Cap-Toe Oxford",
+              "shortDesc": "De meest formele, klassieke herenschoen.",
+              "pros": [
+                "Hoogste formaliteit",
+                "Makkelijk op te poetsen"
+              ],
+              "cons": [
+                "Iets warmer en minder zomers-Italiaans dan suède loafers"
+              ],
+              "tuscanyScore": 3,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "shoeType": "oxford"
+              }
+            },
+            {
+              "id": "double_monk",
+              "name": "Double Monk Strap (Suède of Kalfsleer)",
+              "shortDesc": "Stijlvol alternatief met dubbele gesp.",
+              "pros": [
+                "Gespen kunnen matchen met het goud/staal van je horloge"
+              ],
+              "cons": [
+                "Iets zwaarder uiterlijk dan een loafer"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "shoeType": "monk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shoe_color",
+          "label": "Kleur Schoenen",
+          "whyItMatters": "Donkerbruin (espresso/chocolade) oogt veel chiquer en formeler bij donkergroen dan fel cognac.",
+          "nassauTailorsNote": "Zorg dat de schoenkleur donkerder of even diep is als de hoornen knopen van je pak.",
+          "visualType": "color_swatches",
+          "options": [
+            {
+              "id": "dark_espresso_brown",
+              "name": "Donkerbruin / Espresso Suède",
+              "shortDesc": "Rijk, diep en tijdloos bij botanisch groen.",
+              "hex": "#3B271C",
+              "pros": [
+                "Chique en gebalanceerd (trekt de blik niet weg naar je voeten)",
+                "Minder vlekgevoelig dan licht suède"
+              ],
+              "cons": [
+                "Geen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "shoeColor": "#3B271C"
+              }
+            },
+            {
+              "id": "tobacco_snuff_suede",
+              "name": "Tabak / Warm Middenbruin Suède",
+              "shortDesc": "Iets zomerser en lichter bruin.",
+              "hex": "#7A4E2D",
+              "pros": [
+                "Zomerse Italiaanse flair"
+              ],
+              "cons": [
+                "Iets informeler in de avond en gevoeliger voor stof"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "shoeColor": "#7A4E2D"
+              }
+            },
+            {
+              "id": "oxblood_burgundy",
+              "name": "Donker Bourgondië / Oxblood Leer",
+              "shortDesc": "Klassieke kennerscombinatie met donkergroen.",
+              "hex": "#4A1C24",
+              "pros": [
+                "Zeer onderscheidend en chic"
+              ],
+              "cons": [
+                "Minder zomers dan donkerbruin suède"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "shoeColor": "#4A1C24"
+              }
+            }
+          ]
+        },
+        {
+          "id": "socks_style",
+          "label": "Sokken (Essentieel bij Loafers!)",
+          "whyItMatters": "Bij een 3-delig pak en loafers heb je twee totaal verschillende stijlen: lange dunne kniekousen (klassiek) of onzichtbare loafersokken (Italiaans zomers).",
+          "nassauTailorsNote": "Test dit thuis met de ingelopen loafers én bij het dansen (blaren voorkomen!).",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "no_show_or_over_calf",
+              "name": "Dunne Kniekousen (Over-the-calf Fil d'Écosse)",
+              "shortDesc": "In donkergroen of donkerbruin: zakt nooit af en oogt altijd verzorgd.",
+              "pros": [
+                "Geen blote benen bij zitten op de voorste rij tijdens ceremonie",
+                "Voorkomt blaren tijdens Quickstep/Jive",
+                "Ademend fijn katoen"
+              ],
+              "cons": [
+                "Minder blote enkel dan de 'sprezzatura' look"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "socks": "dark_over_calf"
+              }
+            },
+            {
+              "id": "invisible_no_show",
+              "name": "Onzichtbare No-Show Loafersokken (Met siliconen hiel)",
+              "shortDesc": "Luchtige Italiaanse zomerlook met subtiel stukje enkel.",
+              "pros": [
+                "Koel en uitgesproken Italiaans bij omslag + no break"
+              ],
+              "cons": [
+                "Iets minder formeel bij een 3-delig pak; zorg dat ze niet afzakken tijdens het dansen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 3,
+              "recommended": false,
+              "avatarPatch": {
+                "socks": "no_show"
+              }
+            }
+          ]
+        },
+        {
+          "id": "belt_choice",
+          "label": "Riem",
+          "whyItMatters": "Kies je voor side adjusters (zijsluiting), dan draag je bewust géén riem.",
+          "nassauTailorsNote": "Scheelt een accessoire én houdt de lijn onder je gilet kaarsrecht.",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "no_belt_side_adjusters",
+              "name": "Geen riem (Met Side Adjusters)",
+              "shortDesc": "De schoonste, meest authentieke maatwerkoplossing.",
+              "pros": [
+                "Geen bult onder gilet",
+                "Strakke verticale lijn"
+              ],
+              "cons": [
+                "Alleen i.c.m. broek zonder riemlussen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "hasBelt": false
+              }
+            },
+            {
+              "id": "matching_suede_belt",
+              "name": "Matchende Donkerbruine Suède Riem (3 cm)",
+              "shortDesc": "Alleen indien je kiest voor riemlussen.",
+              "pros": [
+                "Praktisch bij los dragen van de broek"
+              ],
+              "cons": [
+                "Niet ideaal onder een gilet"
+              ],
+              "tuscanyScore": 4,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "hasBelt": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "step": 9,
+      "title": "Horloge, Zonnebril & Accessoires",
+      "subtitle": "Metaaltinten op elkaar afstemmen (staal + goud)",
+      "icon": "watch",
+      "decisions": [
+        {
+          "id": "watch_styling",
+          "label": "Horloge & Metaalharmonie",
+          "whyItMatters": "Je tweekleurige Tissot Le Locle Powermatic 80 (staal & goud) is een klassiek dress watch. Omdat er zowel zilver als goud in zit, matcht het moeiteloos met je trouwring en subtiele gouden/messing details.",
+          "nassauTailorsNote": "Vergeet niet je Tissot te dragen bij de pasafspraak zodat de linkermanchet exact 1 cm ruimer wordt gemaakt.",
+          "visualType": "accessory_card",
+          "options": [
+            {
+              "id": "tissot_two_tone",
+              "name": "Tissot Le Locle Powermatic 80 (Tweekleurig Staal/Goud)",
+              "shortDesc": "Slank automatisch dress watch — perfect passend onder de manchet.",
+              "pros": [
+                "Past naadloos bij zowel gouden trouwring als stalen/messing gespjes",
+                "Tijdloze Zwitserse elegantie"
+              ],
+              "cons": [
+                "Laat het horloge een week voor vertrek even professioneel reinigen/poetsen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "watch": "two_tone_dress"
+              }
+            },
+            {
+              "id": "no_watch_traditional",
+              "name": "Geen horloge (Strikt traditioneel)",
+              "shortDesc": "Oude etiquette: 'op je trouwdag kijk je niet op de tijd'.",
+              "pros": [
+                "Traditioneel gebaar"
+              ],
+              "cons": [
+                "Zonde om zo'n mooi passend dress watch thuis te laten"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "watch": "none"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sunglasses",
+          "label": "Zonnebril (Buitenceremonie & Receptie in Toscane)",
+          "whyItMatters": "In juni in Sinalunga staat de zon hoog. Een goede zonnebril voor tijdens de borrel/receptie voorkomt dichtgeknepen ogen (afzetten tijdens de ceremonie en officiële portretten!).",
+          "nassauTailorsNote": "Een schildpad (Tortoise) montuur met groene of bruine glazen past magisch bij een botanisch groen pak en bruine suède loafers.",
+          "visualType": "accessory_card",
+          "options": [
+            {
+              "id": "classic_tortoise",
+              "name": "Klassiek Tortoise / Schildpad (bijv. Persol / Ray-Ban Clubmaster)",
+              "shortDesc": "Warm bruin gevlamd montuur met groene of bruine lenzen.",
+              "hex": "#5E3A22",
+              "pros": [
+                "Matcht perfect met hoornen knopen, suède loafers en gouden horlogeaccenten",
+                "100% Italiaanse filmster-vibe"
+              ],
+              "cons": [
+                "Geen sportbril meenemen naar de receptie!"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "sunglasses": "tortoise"
+              }
+            },
+            {
+              "id": "gold_metal_frame",
+              "name": "Slank Goudkleurig Metaal Montuur",
+              "shortDesc": "Licht, verfijnd en subtiel.",
+              "hex": "#C9A961",
+              "pros": [
+                "Pakt de gouden kleur van het horloge en de trouwring op"
+              ],
+              "cons": [
+                "Iets fragieler"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "sunglasses": "gold_wire"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flowers",
+      "step": 10,
+      "title": "Bloemen (Corsage) & Finishing Touch",
+      "subtitle": "De directe visuele link met het bruidsboeket",
+      "icon": "flower",
+      "decisions": [
+        {
+          "id": "boutonniere_style",
+          "label": "Stijl van de Corsage (Boutonnière)",
+          "whyItMatters": "De corsage verbindt jouw outfit direct met het bruidsboeket van Finley en de bloemstyling op Villa Castelletto.",
+          "nassauTailorsNote": "Houd het formaat verfijnd (max. 6–8 cm hoog) zodat het revers van een licht zomerpak niet omklapt.",
+          "visualType": "flower_svg",
+          "options": [
+            {
+              "id": "tuscan_olive_white_bloom",
+              "name": "Toscaans Botanisch (Witte roos/ranonkel + olijftakje)",
+              "shortDesc": "Fris wit bloemetje met zilvergroen olijfblad — puur Toscane.",
+              "hex": "#F8F6F0",
+              "pros": [
+                "Spreekt schitterend af tegen diep botanisch groen",
+                "Verbindt de ivoren das met de locatie in Sinalunga"
+              ],
+              "cons": [
+                "Zorg voor water/koeling tot vlak voor de first look in de hitte"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {
+                "flowerStyle": "olive_white"
+              }
+            },
+            {
+              "id": "minimal_white_rose",
+              "name": "Klassiek Minimalistisch (Eén enkele witte/ivoren bloem)",
+              "shortDesc": "Eén strakke witte roos of anjer zonder extra groen.",
+              "hex": "#FFFFFF",
+              "pros": [
+                "Tijdloos, lichtgewicht en hoogste formaliteit"
+              ],
+              "cons": [
+                "Iets minder mediterraans dan met een olijftakje"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {
+                "flowerStyle": "single_white"
+              }
+            },
+            {
+              "id": "warm_terracotta_botanical",
+              "name": "Warm Accent (Crème + zacht abrikoos/terracotta accent)",
+              "shortDesc": "Warme Italiaanse kleurtoets als het bruidsboeket warme tinten heeft.",
+              "hex": "#D9926A",
+              "pros": [
+                "Levendig kleurcontrast op donkergroen"
+              ],
+              "cons": [
+                "Alleen kiezen als het terugkomt in het bruidsboeket"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 4,
+              "recommended": false,
+              "avatarPatch": {
+                "flowerStyle": "warm_accent"
+              }
+            }
+          ]
+        },
+        {
+          "id": "boutonniere_attachment",
+          "label": "Bevestiging op het Revers",
+          "whyItMatters": "Steek nooit een dikke speld door fijne Italiaanse zomerwol — dat laat blijvende gaatjes achter.",
+          "nassauTailorsNote": "Vraag Nassau Tailors om een echt open reversknoopsgat + klein zijden lusje aan de achterzijde van het linker revers!",
+          "visualType": "detail_card",
+          "options": [
+            {
+              "id": "real_buttonhole_with_loop",
+              "name": "Door het echte reversknoopsgat + achterlusje",
+              "shortDesc": "De echte kleermakersmethode: steeltje erdoorheen, nul schade.",
+              "pros": [
+                "Geen speldgaten in de stof",
+                "Zit kaarsrecht en zakt niet weg"
+              ],
+              "cons": [
+                "Bloemist moet de steel dun genoeg afbinden (geef dit vooraf door!)"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": true,
+              "avatarPatch": {}
+            },
+            {
+              "id": "hidden_magnet",
+              "name": "Verborgen Magneetbevestiging",
+              "shortDesc": "Sterke dubbele magneet achter het revers (geen spelden).",
+              "pros": [
+                "Geen gaatjes",
+                "Werkt ook met dikkere corsage-steeltjes",
+                "Makkelijk over te zetten op je gilet als het jasje uitgaat"
+              ],
+              "cons": [
+                "Let op dat de magneet sterk genoeg is tijdens het omhelzen"
+              ],
+              "tuscanyScore": 5,
+              "formalityScore": 5,
+              "recommended": false,
+              "avatarPatch": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

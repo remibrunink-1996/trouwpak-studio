@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: trouwpak-studio
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: ./dist
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /manifest.webmanifest
+        name: Content-Type
+        value: application/manifest+json; charset=utf-8
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

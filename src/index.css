@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F7F4EE;
+  --color-ivory-surface: #FDFBF7;
+  --color-ivory-muted: #EFEAE0;
+  --color-linen-border: #E5DDD0;
+  --color-botanical: #1F3B2C;
+  --color-botanical-dark: #15291E;
+  --color-botanical-soft: #E9EFEA;
+  --color-espresso: #3B271C;
+  --color-champagne: #C5A567;
+  --color-champagne-soft: #F5EFE0;
+  --color-anthracite: #1C1F1D;
+  --color-slate-muted: #5C625E;
+
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F4EE;
+    color: #1C1F1D;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #F7F4EE;
+    background-image:
+      radial-gradient(circle at 12% 0%, rgba(197, 165, 103, 0.08) 0%, transparent 45%),
+      radial-gradient(circle at 88% 10%, rgba(31, 59, 44, 0.05) 0%, transparent 40%);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Safe-area utilities for iPhone notch and home indicator */
+.pt-safe {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+
+.pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 0.75rem);
+}
+
+.bottom-nav-offset {
+  bottom: calc(4.75rem + env(safe-area-inset-bottom));
+}
+
+/* Hide scrollbars cleanly for horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle linen grain card elevation */
+.sartorial-card {
+  background: linear-gradient(180deg, #FDFBF7 0%, #FAF7F1 100%);
+  border: 1px solid #E5DDD0;
+  box-shadow: 0 2px 12px rgba(28, 31, 29, 0.04), 0 1px 2px rgba(28, 31, 29, 0.03);
+}
+
+/* Clean A4 print styling for Nassau Tailors Showroom Dossier */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm 14mm 16mm 14mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #111111 !important;
+    font-size: 10.5pt !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .sartorial-card {
+    background: #FFFFFF !important;
+    box-shadow: none !important;
+    border: 1px solid #D5CEC2 !important;
+  }
+}
