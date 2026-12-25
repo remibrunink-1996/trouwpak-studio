@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1F3B2C"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#C5A567" stroke-width="5" stroke-opacity="0.7"/>
+  <!-- Stylized Peak Lapel & Tie Crest -->
+  <path d="M168 124 L256 322 L344 124 L376 154 L318 228 L340 248 L256 382 L172 248 L194 228 L136 154 Z" fill="#162B20" stroke="#C5A567" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Shirt & Tie -->
+  <path d="M214 134 L256 306 L298 134 Z" fill="#F7F4EE"/>
+  <path d="M244 148 L268 148 L262 174 L274 282 L256 312 L238 282 L250 174 Z" fill="#C5A567"/>
+  <!-- Gold Monogram Arc -->
+  <text x="256" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="8" fill="#F7F4EE">CASTELLETTO</text>
+</svg>

@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/trouwpak-studio/sw.js', { scope: '/trouwpak-studio/' })})}
